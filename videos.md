@@ -17,7 +17,10 @@ description: Short films on how Longreach makes commitments, and the reasons beh
   .lr-videos .lr-thumb::after { content: "▶"; position: absolute; right: 12px; bottom: 10px; width: 38px; height: 38px; border-radius: 50%;
     background: rgba(47, 47, 51, 0.82); color: #fff; font-size: 15px; line-height: 38px; text-align: center; padding-left: 3px; box-sizing: border-box; }
   .lr-videos .lr-card:hover .lr-thumb img, .lr-videos .lr-card:focus-visible .lr-thumb img { transform: scale(1.02); }
-  .lr-videos .lr-card h3 { font-family: "Roboto Slab", Georgia, serif; font-weight: 500; font-size: 1.2rem; margin: 0.85rem 0 0.35rem; }
+  .lr-videos .lr-card h3 { font-family: "Roboto Slab", Georgia, serif; font-weight: 500; font-size: 1.2rem; margin: 0.85rem 0 0.35rem; 
+   padding: .8rem;
+   border-radius: 4px;
+   background-color: #DDDDDD;}
   .lr-videos .lr-card p { margin: 0 0 0.3rem; color: var(--grey); line-height: 1.45; }
   .lr-videos .lr-card p.lr-lead { color: var(--ink); }
   .lr-videos .lr-card .duration { font-size: .8rem }
