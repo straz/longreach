@@ -16,16 +16,25 @@ supabase:
 # `exclude` keeps the raw files out of the built _site.
 data_dir: content
 
+include:
+  - videos.md
+
 exclude:
   - content
   # Vite apps: built by .github/workflows/deploy.yml and copied into _site
   # after the Jekyll build. Jekyll must not process their source trees
   # (otherwise it publishes each app's dev index.html at /<app>/).
   - cards
+  # test1-test8: retired local experiments, untracked (.gitignore); excluded so
+  # a local jekyll serve skips them and their node_modules.
+  - test1
   - test2
   - test3
   - test4
   - test5
+  - test6
+  - test7
+  - test8
   - "*.md"
   - "*~"
   # FIBO atlas: only index.html, atlas.css, atlas.js and data.js are published.
