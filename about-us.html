@@ -6,4 +6,5 @@ permalink: /about-us/
 
 <h1>About us</h1>
 
-{% include carousel.html items=site.data.team type="team" label="Our team" %}
+{% assign active_team = site.data.team |  where: "active", true %}
+{% include carousel.html items=active_team type="team" label="Our team" %}

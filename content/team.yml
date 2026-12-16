@@ -2,6 +2,7 @@
 # Rendered by _includes/carousel.html.
 
 - name: Steve Strassmann, CEO
+  active: true
   bio: >-
     Steve is a 3x founder with a PhD in AI from MIT. He has held senior
     engineering roles at Apple, Benchling, Kyruus, VMware, Orange, and others.
@@ -9,6 +10,7 @@
     at Harvard Medical School and the Wyss Institute.
 
 - name: Michael Schrage, Founding Partner
+  active: true
   bio: >-
     Michael is a Lecturer at the MIT Sloan School of Management and
     Visiting Fellow in the Imperial College Department of Innovation
@@ -18,6 +20,7 @@
     Business Review, the Financial Times, and the Wall Street Journal.
 
 - name: Stan Kugell, Director
+  active: false
   bio: >-
     Stan was a researcher at the MIT AI Lab, Stanford AI Lab, and Xerox PARC,
     and the founder of three software companies. He's a board director of a
