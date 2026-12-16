@@ -1,0 +1,41 @@
+- id: 1Ru5_NV_al2WsvVG_RBodh2IuZXUNcl5Q
+  title: "Our Insight: Commitments and workflows"
+  class: top
+  thumb: insight.jpg
+  duration: 1m 35s
+
+- id: 13awSyMYEg5T4uBFj4raUaw0H0PpXLWgA
+  title: "Our Invention: The computable why"
+  class: top
+  thumb: invention.jpg
+  duration: 1m 40s
+
+- id: 1AKK0Q30TtAxlmd_EM8boSO1QDAL9zAFr
+  title: "Fairhaven: Committed capital, new uses"
+  class: usecase
+  thumb: use-case-1-fairhaven.jpg
+  duration: 1m 39s
+
+- id: 1AKP336qgisUYSuHGvtBGAqkfDoAhYix0
+  title: "Verity Investments: Reusable reasoning"
+  class: usecase  
+  thumb: use-case-2-verity.jpg
+  duration: 1m 41s
+
+- id: 1l_NwnfqYd2WoaP8zqd970afJwOtWAdhy
+  title: "Sensible Supply: The system, not the project"
+  class: usecase
+  thumb: use-case-3-sensible.jpg
+  duration: 1m 39s
+
+- id: 1uW_LGNze6Kv-bfZLjKhVrILDatIiCX2z
+  title: "Custom Cedar: The right to wait"
+  class: usecase
+  thumb: use-case-4-cedar.jpg
+  duration: 1m 30s
+
+- id: 1YuYOhRvZ80EB6rcqWbS5pCzOj-5cR4_j
+  title: "Oval Pie Capital: Calibrating conviction"
+  class: usecase
+  thumb: use-case-5-ovalpie.jpg
+  duration: 1m 32s  
