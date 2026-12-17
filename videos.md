@@ -6,6 +6,7 @@ description: Short films on how Longreach makes commitments, and the reasons beh
 ---
 
 <style>
+  .lr-videos > h3 {border-top: 2px green solid; padding-top: 1em;}
   .lr-videos { --ink: #2f2f33; --grey: #6f6f76; --line: #d9dadf; --sage: #3f7a5b; }
   .lr-videos h2 { font-family: "Roboto Slab", Georgia, serif; font-weight: 500; color: var(--ink); margin: 2.2rem 0 0.4rem; }
   .lr-videos .lr-eyebrow { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); margin: 0 0 1.2rem; }
